@@ -96,6 +96,9 @@ const constantData = {
                 "CSS3",
                 "Redux",
                 "MUI",
+                ".NET MAUI",
+                "XAML",
+                "Mobile UI Development",
             ],
         },
         {
