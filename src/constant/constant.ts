@@ -1,4 +1,5 @@
 import kamkaj from "../assets/kamkaj.jpg"
+import kamkajApp from "../assets/kamkajApp.png"
 import crmhub from "../assets/crmhub.jpg"
 import videoAppImg from "../assets/video-app.jpg"
 import localGuideImg from "../assets/local-bg.jpg"
@@ -187,21 +188,42 @@ const constantData = {
             image: crmhub,
         }
         ,
+        // {
+        //     title: "Local Guide Platform",
+        //     description:
+        //         "A local guide platform built with Next.js and Tailwind CSS, offering users a seamless experience to discover and explore local attractions, restaurants, and events. The platform features a modern UI, responsive design, and PWA capabilities for offline access.",
+        //     technologies: [
+        //         "Next.js",
+        //         "Tailwind CSS",
+        //         "PWA",
+        //         "Sanity CMS",
+
+
+        //     ],
+        //     liveUrl: "https://local-guide-4rqy.vercel.app/",
+        //     image: localGuideImg
+        // },
+
+
         {
-            title: "Local Guide Platform",
+            title: "Kam Kaj – Home Services Mobile Application",
             description:
-                "A local guide platform built with Next.js and Tailwind CSS, offering users a seamless experience to discover and explore local attractions, restaurants, and events. The platform features a modern UI, responsive design, and PWA capabilities for offline access.",
+                "A mobile application for Kam Kaj, a home and personal services platform in Pakistan. The application allows customers to explore various home maintenance, repair, cleaning, and personal care services and conveniently request professional services at their doorstep. Contributed to the frontend development in 2024, focusing on building user-friendly mobile interfaces, implementing responsive layouts, and delivering a smooth user experience using .NET MAUI.",
+
             technologies: [
-                "Next.js",
-                "Tailwind CSS",
-                "PWA",
-                "Sanity CMS",
-
-
+                ".NET MAUI",
+                "C#",
+                "XAML",
+                "Mobile UI Development",
+                "Responsive UI Design",
+                // "Frontend Development"
             ],
-            liveUrl: "https://local-guide-4rqy.vercel.app/",
-            image: localGuideImg
+
+            liveUrl: "https://play.google.com/store/apps/details?id=com.kamkaj.connect",
+            githubUrl: null,
+            image: kamkajApp,
         },
+
 
     ],
 };
